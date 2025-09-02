@@ -59,11 +59,7 @@ ds-salary-project/
     └── metadata.json
 ```
 
-## 🤝 Interview Talking Points
-- Why a Pipeline? Reproducibility, same preprocessing for train & inference.
-- Feature choices: role, experience, location, remote ratio, company size.
-- Metrics: R² and RMSE; how you chose the best model.
-- Business angle: helps freshers set realistic expectations by role/location/skills.
+
 
 ## 📄 License
 This project uses the public domain data from AIJobs. Your code in this repo is MIT-licensed by default; you may change it.
