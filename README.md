@@ -1,4 +1,4 @@
-# Job Market Analysis & Salary Prediction (Fresher-Friendly)
+# Job Market Analysis & Salary Prediction 
 
 An end-to-end data science project you can showcase in interviews. It covers:
 - Data acquisition (programmatic download)
